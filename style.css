@@ -1,0 +1,8 @@
+body { font-family: sans-serif; background: #f0f2f5; display: flex; justify-content: center; padding-top: 50px; }
+.container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 350px; text-align: center; }
+input { width: 90%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 5px; }
+button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; margin-top: 5px; }
+button:hover { background: #0056b3; }
+#messages { height: 300px; border: 1px solid #eee; margin: 10px 0; overflow-y: auto; text-align: left; padding: 10px; display: flex; flex-direction: column; }
+.msg { margin-bottom: 8px; font-size: 0.9em; }
+.msg b { color: #007bff; }

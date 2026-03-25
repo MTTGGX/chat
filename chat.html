@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>TokenChat - Salas Privadas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="setup-container" class="container">
+        <h1>TokenChat</h1>
+        <input type="text" id="user-name" placeholder="Seu Nome">
+        <hr>
+        <div class="actions">
+            <button onclick="createRoom()">Criar Nova Sala</button>
+            <p>ou</p>
+            <input type="text" id="room-token" placeholder="Cole o Token da Sala">
+            <button onclick="joinRoom()">Entrar na Sala</button>
+        </div>
+    </div>
+
+    <div id="chat-container" class="container" style="display:none;">
+        <header>
+            <small>Sala: <span id="display-token"></span></small>
+            <button onclick="exitRoom()">Sair</button>
+        </header>
+        <div id="messages"></div>
+        <div class="input-area">
+            <input type="text" id="msg-input" placeholder="Digite sua mensagem...">
+            <button onclick="sendMessage()">Enviar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
